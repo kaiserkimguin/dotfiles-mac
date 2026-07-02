@@ -1,0 +1,9 @@
+#!/bin/bash
+options=(
+    style=round
+    width=6.0
+    hidpi=on
+    active_color=0xffe1a127   # IC Orange — focused window
+    inactive_color=0xff1e3a5f # dark navy — unfocused windows
+)
+borders "${options[@]}"

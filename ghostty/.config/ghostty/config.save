@@ -1,0 +1,15 @@
+# Looks
+font-family = "JetBrainsMono Nerd Font"
+font-size = 13
+theme = dark:IC Orange PPL,light:
+
+# Critical: lets Option act as Alt (Neovim needs this)
+macos-option-as-alt = true
+
+# Cmd → Meta translation for tmux (mirrors Alt+hjkl on Linux)
+keybind = cmd+h=text:\x1bh
+keybind = cmd+j=text:\x1bj
+keybind = cmd+k=text:\x1bk
+keybind = cmd+l=text:\x1bl
+keybind = cmd+shift+h=text:\x1bH
+keybind = cmd+shift+l=text:\x1bL
